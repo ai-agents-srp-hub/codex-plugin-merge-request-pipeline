@@ -1,0 +1,4 @@
+interface:
+  display_name: "Merge Request Pipeline"
+  short_description: "GitHub/GitLab 단계별 PR·MR 생성, 병합 감지와 FF 동기화"
+  default_prompt: "$merge-request-pipeline을 사용해서 결과물의 PR/MR 생성, 병합 완료 감지, 브랜치 현행화를 진행해 주세요."
