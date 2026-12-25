@@ -1,6 +1,6 @@
 {
   "name": "codex-plugin-merge-request-pipeline",
-  "version": "1.2.2",
+  "version": "1.2.3",
   "description": "GitHub/GitLab PR·MR을 작업 브랜치에서 develop, main까지 순차 생성하고 병합 감지 후 브랜치를 fast-forward로 현행화하는 Codex 플러그인입니다.",
   "author": {
     "name": "ai-agents-srp-hub"
